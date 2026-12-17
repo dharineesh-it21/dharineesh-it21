@@ -1,82 +1,104 @@
-<div align="center">
+<!-- Banner Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1B365D,100:00BFFF&height=190&section=header&text=Dharineesh%20Y&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%7C%20Java%20Full%20Stack%20%7C%20ERP%20Customization&descAlignY=58&descSize=16" alt="Dharineesh Y Banner" width="100%" />
+</p>
 
-# Dharineesh Y
-**Web Developer** · ERP Customization & Full-Stack Web Applications · Tamil Nadu, India
+<!-- Typing Subtitle -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Building+Responsive+Web+Applications;Customizing+ERP+Modules+%40+Winsoft;Java+Full+Stack+%7C+React.js+%7C+Spring+Boot;Clean+UI.+Reliable+Code.+Real+Impact." alt="Typing SVG" />
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-0F172A?style=flat-square&logo=vercel&logoColor=38BDF8)](https://my-portfolio-weld-pi-58.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dharineesh--y-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dharineesh-y/)
-[![GitHub](https://img.shields.io/badge/GitHub-dharineesh--it21-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dharineesh-it21)
-[![Email](https://img.shields.io/badge/Email-dharineesh303%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dharineesh303@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B91%207339060277-1E293B?style=flat-square)](#contact)
-
-</div>
-
----
-
-## About
-
-Web Developer with hands-on experience in web application development, responsive front-end design, ERP module customization, and ongoing software maintenance. Skilled in Java, HTML5, CSS3, JavaScript, React.js, Java Servlet, Spring Boot, and database management[cite: 11]. Experienced in debugging application issues, supporting business workflows, and working directly with clients and internal teams to deliver updates[cite: 11].
-
----
-
-## Experience
-
-### **Web Developer — Winsoft Solutions India**
-*Jan 2026 – Present*[cite: 11]
-
-- Built responsive UI pages and updated web application features using HTML5, CSS3, and JavaScript[cite: 11].
-- Customized and maintained ERP software modules supporting business workflows, inventory, and reporting[cite: 11].
-- Debugged and fixed application issues with minimal disruption, improving stability across client deployments[cite: 11].
-- Collaborated with clients and internal teams to gather feedback, improve module usability, and ship regular updates[cite: 11].
-
----
-
-## Project
-
-### **Event Management System**
-*Tech Stack:* `HTML5` `CSS3` `JavaScript` `React.js` `Java Servlet` `MySQL`[cite: 11]
-
-- Built a web-based application for creating and managing events, including registrations, participant tracking, and digital pass generation[cite: 11].
-- Developed workflow modules for event creation, administrative control, and real-time status updates[cite: 11].
-- Implemented responsive front-end interfaces and form validations to support user registration across desktop and mobile devices[cite: 11].
-- Integrated backend database management for storing, retrieving, and reporting attendee and event records[cite: 11].
-
----
-
-## Technical Skills
-
-| Category | Skills |
-| :--- | :--- |
-| **Programming Languages** | Java, C[cite: 11] |
-| **Frontend** | HTML5, CSS3, JavaScript, React.js, Bootstrap[cite: 11] |
-| **Backend** | Java Servlet, Spring Boot[cite: 11] |
-| **Database** | MySQL, MongoDB[cite: 11] |
-| **Tools** | Git, GitHub, Postman, Eclipse, VS Code[cite: 11] |
+<!-- Live Badges & Connect Buttons -->
+<p align="center">
+  <a href="https://my-portfolio-weld-pi-58.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=00BFFF" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/dharineesh-y/" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dharineesh303@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,c,html,css,js,react,bootstrap,spring,mysql,mongodb,git,github,postman,eclipse,vscode&perline=8" alt="Tech Stack Icons" />
+  <img src="https://komarev.com/ghpvc/?username=dharineesh-it21&label=PROFILE%20VIEWS&color=1B365D&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/dharineesh-it21?label=FOLLOWERS&color=00BFFF&style=flat-square" alt="Followers" />
+  <img src="https://img.shields.io/badge/LOCATION-Tamil%20Nadu%2C%20India-0F172A?style=flat-square" alt="Location" />
 </p>
 
 ---
 
-## Education, Certification & Languages
+### 🧑‍💻 About Me
+- 🏢 **Web Developer** @ **Winsoft Solutions India** (`Jan 2026 – Present`)
+- 🛠️ **Event Management System** (`HTML5`, `CSS3`, `JavaScript`, `React.js`, `Java Servlet`, `MySQL`)
+- 🎓 **B.Tech. IT** — Bannari Amman Institute of Technology (`2021 – 2025`)
+- 🌐 **Portfolio:** [my-portfolio-weld-pi-58.vercel.app](https://my-portfolio-weld-pi-58.vercel.app/)
+- 📫 **Contact:** [dharineesh303@gmail.com](mailto:dharineesh303@gmail.com) 
 
-- **B.Tech. in Information Technology** — Bannari Amman Institute of Technology *(2021 – 2025 | CGPA: 6.19)*[cite: 11]
-- **Higher Secondary Certificate (HSC)** — SSVM Matric Higher Secondary School *(2019 – 2021 | 72.2%)*[cite: 11]
-- **Certification:** Java Full Stack Development Certification — Pumo Technovation *(Jun 2025 – Nov 2025)*[cite: 11]
-- **Languages Known:** English, Tamil, Kannada (Conversational)[cite: 11]
 
 ---
 
-## GitHub Activity
-
+### 🌐 Connect With Me
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dharineesh-it21&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharineesh-it21&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+  <a href="https://my-portfolio-weld-pi-58.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-090D16?style=for-the-badge&logo=vercel&logoColor=00BFFF" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/dharineesh-it21" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-131B2E?style=for-the-badge&logo=github&logoColor=00BFFF" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/dharineesh-y/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0E294B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dharineesh303@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-1A1025?style=for-the-badge&logo=gmail&logoColor=FF6B6B" alt="Gmail" />
+  </a>
 </p>
 
 ---
 
-<p align="center" id="contact">
-  <strong>Dharineesh Y</strong> · Tamil Nadu, India · <a href="mailto:dharineesh303@gmail.com">dharineesh303@gmail.com</a> · <code>+91 7339060277</code>
+### ⚡ Tech Stack
+
+#### 🎨 Frontend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" alt="Frontend" />
+</p>
+
+#### ☕ Backend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,c,spring&theme=dark" alt="Backend" />
+</p>
+
+#### 🗄️ Database
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Database" />
+</p>
+
+#### 🧰 Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,eclipse,vscode&theme=dark" alt="Tools" />
+</p>
+
+---
+
+### 📊 GitHub Contributions
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dharineesh-it21&show_icons=true&hide_border=true&bg_color=090D16&title_color=00BFFF&icon_color=00BFFF&text_color=E2E8F0" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharineesh-it21&layout=compact&hide_border=true&bg_color=090D16&title_color=00BFFF&text_color=E2E8F0" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dharineesh-it21&bg_color=090D16&color=00BFFF&line=38BDF8&point=FFFFFF&area_color=00BFFF&hide_border=true" alt="GitHub Activity Graph" />
+</p>
+
+---
+
+### 🔥 Quote
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1200&color=00BFFF&center=true&vCenter=true&width=620&lines=Ship+clean+code.+Solve+real+workflows.;Keep+iterating+until+it+feels+effortless." alt="Quote" />
+</p>
+
+<!-- Footer Wave -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:1B365D,100:0F172A&height=100&section=footer" width="100%" />
 </p>
